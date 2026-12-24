@@ -2,6 +2,26 @@
 
 我自己在用的 Claude Code skill。目前有一个：**weekly-report（周报）**。
 
+## 一分钟上手
+
+需要先装好 [Claude Code](https://claude.com/claude-code) 和 [uv](https://docs.astral.sh/uv/)。
+
+1. 在终端运行：
+
+   ```bash
+   git clone https://github.com/Pluviobyte/my-skills.git
+   mkdir -p ~/.claude/skills
+   cp -R my-skills/skills/weekly-report ~/.claude/skills/
+   ```
+
+2. 打开 Claude Code，说：“把 weekly-report 这个 skill 里的 /Users/Shared/gh/试用间 全部换成 <你的文件夹路径>”。
+3. 在你的文件夹里新建 `本周资料`，把这周的文件放进去。
+4. 对 Claude Code 说：“写周报”。
+
+第一次写周报时，Claude 会先问你要不要安装转换工具（约 256 MB），同意后才会装，下载时间另算。
+
+详细说明见下面的[怎么装](#怎么装)和[怎么用](#怎么用)。
+
 ## 这是什么
 
 把一周的资料丢进一个文件夹，对 Claude Code 说一句“写周报”，它会：
